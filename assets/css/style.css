@@ -1,0 +1,309 @@
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #f4f7fc;
+    padding: 2rem 1.5rem;
+}
+
+/* main container max-width & card style */
+.dashboard-container {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* header area modern */
+.page-header-custom {
+    background: white;
+    border-radius: 28px;
+    padding: 1rem 1.8rem;
+    margin-bottom: 1.8rem;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02), 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.page-header-custom h4 {
+    font-weight: 700;
+    background: linear-gradient(135deg, #1A2A4F, #2C3E66);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin: 0;
+    font-size: 1.65rem;
+    letter-spacing: -0.3px;
+}
+
+.btn-add-patient {
+    background-color: #1F4870 !important;
+    border: none !important;
+    padding: 0.6rem 1.8rem !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    color: white !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 8px rgba(31, 72, 112, 0.3) !important;
+    cursor: pointer !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.btn-add-patient:hover {
+    background: #0f3554;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(31, 72, 112, 0.25);
+}
+
+/* alert styling modern */
+.alert-custom {
+    border-radius: 20px;
+    border: none;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+}
+
+/* Filter bar card refinement */
+.filter-card {
+    background: white;
+    border-radius: 24px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.filter-input-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.filter-input-group input,
+.filter-input-group select {
+    border-radius: 40px !important;
+    padding: 0.5rem 1rem;
+    border: 1px solid #e2e8f0;
+    font-size: 0.9rem;
+    background: #ffffff;
+    transition: 0.2s;
+}
+
+.filter-input-group input:focus,
+.filter-input-group select:focus {
+    border-color: #2C7DA0;
+    box-shadow: 0 0 0 3px rgba(44, 125, 160, 0.2);
+    outline: none;
+}
+
+.btn-filter {
+    border-radius: 40px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    background: #1F4870;
+    border: none;
+}
+
+.btn-clear {
+    border-radius: 40px;
+    padding: 0.5rem 1.4rem;
+    background: #f1f5f9;
+    border: 1px solid #dee2e6;
+    color: #2d3e5f;
+}
+
+.btn-clear:hover {
+    background: #e9eef3;
+}
+
+/* Table improvements: clean + modern */
+.table-responsive {
+    max-height: 500px;
+    overflow-y: auto;
+    overflow-x: auto;
+}
+.table-responsive table {
+    min-width: 800px;
+    margin-bottom: 0;
+}
+.custom-table {
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.custom-table thead th {
+    background: #F8FAFE;
+    color: #1a2c3e;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 1rem 0.8rem;
+    border-bottom: 1px solid #e9edf2;
+    border-top: none;
+}
+
+.custom-table tbody td {
+    vertical-align: middle;
+    padding: 0.9rem 0.8rem;
+    font-size: 0.9rem;
+    background-color: white;
+    border-color: #f0f2f5;
+    color: #1e2f3f;
+}
+
+.custom-table tbody tr:hover td {
+    background-color: #fafcff;
+    transition: 0.1s;
+}
+
+/* badge gender */
+.badge-gender {
+    display: inline-block;
+    padding: 0.3rem 0.9rem;
+    border-radius: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.badge-male {
+    background: #e1f0fe;
+    color: #136b9c;
+}
+
+.badge-female {
+    background: #fee9f0;
+    color: #bc3f6b;
+}
+
+.badge-other {
+    background: #e9ecef;
+    color: #5f6c7a;
+}
+
+/* action buttons */
+.btn-action-icon {
+    background: transparent;
+    border: none;
+    font-size: 1.2rem;
+    margin: 0 0.3rem;
+    transition: all 0.15s;
+    border-radius: 30px;
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-edit-icon {
+    color: #2c7da0;
+}
+
+.btn-edit-icon:hover {
+    background: #e8f3f8;
+    transform: scale(1.05);
+    color: #1f5e7e;
+}
+
+.btn-delete-icon {
+    color: #d9534f;
+}
+
+.btn-delete-icon:hover {
+    background: #ffe8e6;
+    transform: scale(1.05);
+    color: #c9302c;
+}
+
+/* Pagination modern */
+.pagination .page-item .page-link {
+    border-radius: 30px !important;
+    margin: 0 3px;
+    color: #1F4870;
+    font-weight: 500;
+    border: 1px solid #e2e8f0;
+    background: white;
+}
+
+.pagination .page-item.active .page-link {
+    background: #1F4870;
+    border-color: #1F4870;
+    color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.pagination .page-item.disabled .page-link {
+    color: #adb5bd;
+}
+
+/* modal touches */
+.modal-content {
+    border-radius: 28px;
+    border: none;
+    overflow: hidden;
+}
+
+.modal-header {
+    border-bottom: 1px solid #f0f2f5;
+    background: #ffffff;
+    padding: 1.2rem 1.8rem;
+}
+
+.modal-footer {
+    border-top: 1px solid #f0f2f5;
+    padding: 1rem 1.8rem;
+}
+
+.form-control,
+.form-select {
+    border-radius: 16px;
+    padding: 0.6rem 1rem;
+    border: 1px solid #e2e8f0;
+}
+
+.btn-modal-submit {
+    background: #1F4870;
+    border-radius: 40px;
+    padding: 0.5rem 1.6rem;
+}
+
+.btn-modal-secondary {
+    border-radius: 40px;
+    background: #f1f5f9;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 1rem;
+    }
+
+    .filter-input-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .custom-table thead th {
+        font-size: 0.7rem;
+        padding: 0.7rem 0.4rem;
+    }
+
+    .custom-table tbody td {
+        font-size: 0.8rem;
+        padding: 0.7rem 0.4rem;
+    }
+
+    .page-header-custom h4 {
+        font-size: 1.3rem;
+    }
+}
+
+/* empty state improvements */
+.empty-state {
+    transition: all 0.2s;
+}
